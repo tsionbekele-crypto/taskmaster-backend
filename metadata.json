@@ -1,0 +1,6 @@
+{
+  "name": "TaskMaster Pro",
+  "description": "A comprehensive task management application with role-based access control, real-time filtering, and full CRUD capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
